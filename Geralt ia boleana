@@ -1,0 +1,5 @@
+# IA Dinastía - Primer algoritmo 2026
+dragón = True
+espada = True
+if dragón and espada:
+    print("✅ GERALT GANA - DINASTÍA INICIADA")
