@@ -1,0 +1,6 @@
+# Dinastía IA booleana - Primer commit 2026 desde cama AR
+dragón = True
+espada = True
+
+if dragón and espada:
+    print("✅ GERALT PELEA Y GANA - DINASTÍA INICIADA")
